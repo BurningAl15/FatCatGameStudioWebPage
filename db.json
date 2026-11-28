@@ -70,9 +70,17 @@
       "privacyPolicy": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/mix2word/",
       "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/Mix2WordIcon.webp",
       "storeLinks": {
+        "appStore": null,
         "googlePlay": "https://play.google.com/store/apps/details?id=com.FatCatGame.Mix2Word",
         "itch": null,
-        "youtube": null
+        "youtube": null,
+        "all": [
+          {
+            "label": "Google Play",
+            "platform": "Android",
+            "url": "https://play.google.com/store/apps/details?id=com.FatCatGame.Mix2Word"
+          }
+        ]
       }
     },
     {
@@ -144,9 +152,17 @@
       "privacyPolicy": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/pigyear/",
       "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/PigYearLogo.webp",
       "storeLinks": {
+        "appStore": null,
         "googlePlay": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.PigYearFF",
         "itch": null,
-        "youtube": null
+        "youtube": null,
+        "all": [
+          {
+            "label": "Google Play",
+            "platform": "Android",
+            "url": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.PigYearFF"
+          }
+        ]
       }
     },
     {
@@ -218,9 +234,17 @@
       "privacyPolicy": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/lazylovers/",
       "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/LazyLovers.webp",
       "storeLinks": {
+        "appStore": null,
         "googlePlay": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.LazyLovers",
         "itch": null,
-        "youtube": null
+        "youtube": null,
+        "all": [
+          {
+            "label": "Google Play",
+            "platform": "Android",
+            "url": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.LazyLovers"
+          }
+        ]
       }
     },
     {
@@ -293,9 +317,22 @@
       "privacyPolicy": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/pizzamaster/",
       "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/PizzaMasterLogo.webp",
       "storeLinks": {
+        "appStore": null,
         "googlePlay": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.PizzaMaster",
         "itch": "https://fatcatgamestudio.itch.io/pizza-master",
-        "youtube": "https://youtu.be/5XpLHl2ZkQQ"
+        "youtube": "https://youtu.be/5XpLHl2ZkQQ",
+        "all": [
+          {
+            "label": "Google Play",
+            "platform": "Android",
+            "url": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.PizzaMaster"
+          },
+          {
+            "label": "itch.io",
+            "platform": "Web",
+            "url": "https://fatcatgamestudio.itch.io/pizza-master"
+          }
+        ]
       }
     },
     {
@@ -368,9 +405,22 @@
       "privacyPolicy": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/slothysbakery/",
       "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/LogoSlothysBakery.webp",
       "storeLinks": {
+        "appStore": null,
         "googlePlay": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.SlothysBakery",
         "itch": "https://fatcatgamestudio.itch.io/slothys-bakery",
-        "youtube": null
+        "youtube": null,
+        "all": [
+          {
+            "label": "Google Play",
+            "platform": "Android",
+            "url": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.SlothysBakery"
+          },
+          {
+            "label": "itch.io",
+            "platform": "Web",
+            "url": "https://fatcatgamestudio.itch.io/slothys-bakery"
+          }
+        ]
       }
     },
     {
@@ -443,9 +493,22 @@
       "privacyPolicy": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/slothyscafe/",
       "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/SlothysLogo.webp",
       "storeLinks": {
+        "appStore": null,
         "googlePlay": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.SlothysCafe",
         "itch": "https://fatcatgamestudio.itch.io/slothys-cafe",
-        "youtube": null
+        "youtube": null,
+        "all": [
+          {
+            "label": "Google Play",
+            "platform": "Android",
+            "url": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.SlothysCafe"
+          },
+          {
+            "label": "itch.io",
+            "platform": "Web",
+            "url": "https://fatcatgamestudio.itch.io/slothys-cafe"
+          }
+        ]
       }
     },
     {
@@ -517,9 +580,17 @@
       "privacyPolicy": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/matchtherunes/",
       "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/MatchTheRunes.webp",
       "storeLinks": {
+        "appStore": null,
         "googlePlay": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.MatchTheRunes",
         "itch": null,
-        "youtube": null
+        "youtube": null,
+        "all": [
+          {
+            "label": "Google Play",
+            "platform": "Android",
+            "url": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.MatchTheRunes"
+          }
+        ]
       }
     }
   ]

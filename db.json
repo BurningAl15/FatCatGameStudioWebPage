@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-08T23:52:05.212Z",
+  "updatedAt": "2026-11-17T00:00:00Z",
   "games": [
     {
       "name": "Mix2Word",
@@ -64,6 +64,9 @@
           "kind": "gameplay"
         }
       ],
+      "iosStatus": "hidden",
+      "iosUrl": null,
+      "distributionLinks": [],
       "id": "mix2word",
       "slug": "mix2word",
       "description": "A mobile and web puzzle where two images hint at a word you build from the available letters.",
@@ -146,6 +149,9 @@
           "kind": "gameplay"
         }
       ],
+      "iosStatus": "hidden",
+      "iosUrl": null,
+      "distributionLinks": [],
       "id": "pigYearFoodFight",
       "slug": "pigYearFoodFight",
       "description": "A fast-paced food-fight game with colorful characters and quick matches.",
@@ -166,7 +172,7 @@
       }
     },
     {
-      "name": "Lazy Lovers",
+      "name": "Snuggle Sloths",
       "enabled": true,
       "order": 30,
       "genre": "Motion-control maze",
@@ -175,7 +181,7 @@
       ],
       "localized": {
         "en-US": {
-          "name": "Lazy Lovers",
+          "name": "Snuggle Sloths",
           "tagline": "Guide a sloth with a tilt of your phone.",
           "description": "A mobile maze game where you tilt your phone to guide a sloth through hazards and toward his girlfriend.",
           "overview": "Use your phone’s gyroscope and accelerometer to guide a sloth through winding paths, avoid hazards and reach the goal. Short levels focus on motion-based navigation rather than precision platforming.",
@@ -186,7 +192,7 @@
           ]
         },
         "es-ES": {
-          "name": "Lazy Lovers",
+          "name": "Snuggle Sloths",
           "tagline": "Guía a un perezoso inclinando tu teléfono.",
           "description": "Un juego móvil de laberintos donde inclinas el teléfono para guiar a un perezoso entre obstáculos hasta llegar con su novia.",
           "overview": "Usa el giroscopio y el acelerómetro del teléfono para guiar al perezoso por caminos sinuosos, evitar peligros y alcanzar la meta. Los niveles breves se centran en la navegación por movimiento, no en saltos de precisión.",
@@ -201,38 +207,29 @@
       "webStatus": "not_submitted",
       "androidUrl": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.LazyLovers",
       "webUrl": null,
-      "iconUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/LazyLovers.webp",
-      "coverUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/LazyLovers.webp",
+      "iconUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/snuggle-sloths/icon.webp",
+      "coverUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/snuggle-sloths/cover.webp",
       "screenshots": [
-        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/lazy-lovers/0.webp",
-        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/lazy-lovers/1.webp",
-        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/lazy-lovers/2.webp"
+        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/snuggle-sloths/1.webp"
       ],
       "privacyUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/lazylovers/",
       "itchUrl": null,
       "trailerUrl": null,
       "media": [
         {
-          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/lazy-lovers/0.webp",
-          "platform": "Android",
-          "kind": "collage"
-        },
-        {
-          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/lazy-lovers/1.webp",
-          "platform": "Android",
-          "kind": "gameplay"
-        },
-        {
-          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/lazy-lovers/2.webp",
-          "platform": "Android",
+          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/snuggle-sloths/1.webp",
+          "platform": "General",
           "kind": "gameplay"
         }
       ],
+      "iosStatus": "hidden",
+      "iosUrl": null,
+      "distributionLinks": [],
       "id": "lazyLovers",
       "slug": "lazyLovers",
       "description": "A mobile maze game where you tilt your phone to guide a sloth through hazards and toward his girlfriend.",
       "privacyPolicy": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/lazylovers/",
-      "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/LazyLovers.webp",
+      "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/snuggle-sloths/icon.webp",
       "storeLinks": {
         "appStore": null,
         "googlePlay": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.LazyLovers",
@@ -285,7 +282,7 @@
       "androidUrl": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.PizzaMaster",
       "webUrl": "https://fatcatgamestudio.itch.io/pizza-master",
       "iconUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/PizzaMasterLogo.webp",
-      "coverUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/PizzaMasterLogo.webp",
+      "coverUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-pizza-master/cover-current.webp",
       "screenshots": [
         "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-pizza-master/1.webp",
         "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-pizza-master/2.webp",
@@ -311,6 +308,9 @@
           "kind": "gameplay"
         }
       ],
+      "iosStatus": "hidden",
+      "iosUrl": null,
+      "distributionLinks": [],
       "id": "slothysPizzaMaster",
       "slug": "slothysPizzaMaster",
       "description": "An educational fractions game where you run a pizzeria, prepare orders and solve interactive mini-games.",
@@ -372,8 +372,8 @@
       "webStatus": "live",
       "androidUrl": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.SlothysBakery",
       "webUrl": "https://fatcatgamestudio.itch.io/slothys-bakery",
-      "iconUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/LogoSlothysBakery.webp",
-      "coverUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/LogoSlothysBakery.webp",
+      "iconUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-bakery/icon-current.webp",
+      "coverUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-bakery/icon-current.webp",
       "screenshots": [
         "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-bakery/0_1.webp",
         "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-bakery/1.webp",
@@ -399,11 +399,14 @@
           "kind": "gameplay"
         }
       ],
+      "iosStatus": "hidden",
+      "iosUrl": null,
+      "distributionLinks": [],
       "id": "slothysBakery",
       "slug": "slothysBakery",
       "description": "A kid-friendly bakery game with recipes, customer orders and fractions woven into everyday play.",
       "privacyPolicy": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/slothysbakery/",
-      "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/LogoSlothysBakery.webp",
+      "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-bakery/icon-current.webp",
       "storeLinks": {
         "appStore": null,
         "googlePlay": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.SlothysBakery",
@@ -435,24 +438,24 @@
       "localized": {
         "en-US": {
           "name": "Slothy's Café",
-          "tagline": "A cozy café with a little learning on the menu.",
-          "description": "A casual cooking and café-management game with light math woven into orders and preparation.",
-          "overview": "Serve drinks and snacks in Slothy’s welcoming café. Cooking and management make up the core loop, with educational elements included in ordering and preparation.",
+          "tagline": "Explore equivalent fractions with Slothy.",
+          "description": "Learn equivalent fractions by preparing café orders and playing visual fraction activities.",
+          "overview": "Join Slothy in the café to explore equal parts, equivalent fractions and comparisons through playful activities.",
           "features": [
-            "Serve drinks and snacks in a cozy café",
-            "Manage a casual cooking and service loop",
-            "Encounter light math in orders and preparation"
+            "Divide food into equal parts",
+            "Build orders using equivalent fractions",
+            "Choose equivalent fractions and compare their values"
           ]
         },
         "es-ES": {
           "name": "Slothy's Café",
-          "tagline": "Un café acogedor con un poco de aprendizaje en el menú.",
-          "description": "Un juego casual de cocina y gestión de cafetería con matemáticas sencillas integradas en los pedidos y la preparación.",
-          "overview": "Sirve bebidas y bocadillos en el acogedor café de Slothy. La cocina y la gestión forman el ciclo principal, con elementos educativos integrados en los pedidos y la preparación.",
+          "tagline": "Descubre las fracciones equivalentes con Slothy.",
+          "description": "Aprende fracciones equivalentes preparando pedidos y jugando actividades visuales en la cafetería.",
+          "overview": "Acompaña a Slothy y explora partes iguales, fracciones equivalentes y comparaciones mediante actividades de la cafetería.",
           "features": [
-            "Sirve bebidas y bocadillos en un café acogedor",
-            "Gestiona una experiencia casual de cocina y servicio",
-            "Practica matemáticas sencillas en pedidos y preparación"
+            "Divide alimentos en partes iguales",
+            "Arma pedidos con fracciones equivalentes",
+            "Elige equivalencias y compara fracciones"
           ]
         }
       },
@@ -460,38 +463,29 @@
       "webStatus": "live",
       "androidUrl": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.SlothysCafe",
       "webUrl": "https://fatcatgamestudio.itch.io/slothys-cafe",
-      "iconUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/SlothysLogo.webp",
-      "coverUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/SlothysLogo.webp",
+      "iconUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-cafe/icon-current.webp",
+      "coverUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-cafe/icon-current.webp",
       "screenshots": [
-        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-cafe/1.webp",
-        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-cafe/2.webp",
-        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-cafe/3.webp"
+        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-cafe/practice-current.webp"
       ],
       "privacyUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/slothyscafe/",
       "itchUrl": "https://fatcatgamestudio.itch.io/slothys-cafe",
       "trailerUrl": null,
       "media": [
         {
-          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-cafe/1.webp",
-          "platform": "Web",
-          "kind": "collage"
-        },
-        {
-          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-cafe/2.webp",
+          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-cafe/practice-current.webp",
           "platform": "General",
-          "kind": "artwork"
-        },
-        {
-          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-cafe/3.webp",
-          "platform": "Web",
           "kind": "gameplay"
         }
       ],
+      "iosStatus": "hidden",
+      "iosUrl": null,
+      "distributionLinks": [],
       "id": "slothysCafe",
       "slug": "slothysCafe",
-      "description": "A casual cooking and café-management game with light math woven into orders and preparation.",
+      "description": "Learn equivalent fractions by preparing café orders and playing visual fraction activities.",
       "privacyPolicy": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/slothyscafe/",
-      "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/SlothysLogo.webp",
+      "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-cafe/icon-current.webp",
       "storeLinks": {
         "appStore": null,
         "googlePlay": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.SlothysCafe",
@@ -574,6 +568,9 @@
           "kind": "gameplay"
         }
       ],
+      "iosStatus": "hidden",
+      "iosUrl": null,
+      "distributionLinks": [],
       "id": "matchTheRunes",
       "slug": "matchTheRunes",
       "description": "A rune-themed memory game where you flip cards and find matching pairs.",
@@ -589,6 +586,122 @@
             "label": "Google Play",
             "platform": "Android",
             "url": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.MatchTheRunes"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Fox’s Tale",
+      "enabled": true,
+      "order": 80,
+      "genre": "Platformer",
+      "platforms": [
+        "Web"
+      ],
+      "iosStatus": "hidden",
+      "iosUrl": null,
+      "androidStatus": "hidden",
+      "androidUrl": null,
+      "webStatus": "live",
+      "webUrl": "https://fatcatgamestudio.itch.io/foxs-tale",
+      "itchUrl": "https://fatcatgamestudio.itch.io/foxs-tale",
+      "trailerUrl": null,
+      "privacyUrl": null,
+      "iconUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/foxs-tale/icon.webp",
+      "coverUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/foxs-tale/cover.webp",
+      "screenshots": [
+        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/foxs-tale/1.webp"
+      ],
+      "localized": {
+        "en-US": {
+          "name": "Fox’s Tale",
+          "tagline": "Explore a pixel-art world as a fox in this platforming adventure.",
+          "description": "Explore a pixel-art world as a fox in this platforming adventure.",
+          "overview": "Explore a pixel-art world as a fox in this platforming adventure.",
+          "features": []
+        },
+        "es-ES": {
+          "name": "Fox’s Tale",
+          "tagline": "Explora un mundo de pixel art con un zorro en esta aventura de plataformas.",
+          "description": "Explora un mundo de pixel art con un zorro en esta aventura de plataformas.",
+          "overview": "Explora un mundo de pixel art con un zorro en esta aventura de plataformas.",
+          "features": []
+        }
+      },
+      "distributionLinks": [],
+      "id": "foxsTale",
+      "slug": "foxsTale",
+      "description": "Explore a pixel-art world as a fox in this platforming adventure.",
+      "privacyPolicy": null,
+      "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/foxs-tale/icon.webp",
+      "storeLinks": {
+        "appStore": null,
+        "googlePlay": null,
+        "itch": "https://fatcatgamestudio.itch.io/foxs-tale",
+        "youtube": null,
+        "all": [
+          {
+            "label": "itch.io",
+            "platform": "Web",
+            "url": "https://fatcatgamestudio.itch.io/foxs-tale"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Alpha Pack",
+      "enabled": true,
+      "order": 90,
+      "genre": "Survival",
+      "platforms": [
+        "Web"
+      ],
+      "iosStatus": "hidden",
+      "iosUrl": null,
+      "androidStatus": "hidden",
+      "androidUrl": null,
+      "webStatus": "live",
+      "webUrl": "https://fatcatgamestudio.itch.io/alpha-pack",
+      "itchUrl": "https://fatcatgamestudio.itch.io/alpha-pack",
+      "trailerUrl": null,
+      "privacyUrl": null,
+      "iconUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/alpha-pack/cover.webp",
+      "coverUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/alpha-pack/cover.webp",
+      "screenshots": [
+        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/alpha-pack/1.webp"
+      ],
+      "localized": {
+        "en-US": {
+          "name": "Alpha Pack",
+          "tagline": "Lead a pack of wolves and survive in a tactical pixel-art adventure.",
+          "description": "Lead a pack of wolves and survive in a tactical pixel-art adventure.",
+          "overview": "Lead a pack of wolves and survive in a tactical pixel-art adventure.",
+          "features": []
+        },
+        "es-ES": {
+          "name": "Alpha Pack",
+          "tagline": "Dirige una manada de lobos y sobrevive en una aventura táctica de pixel art.",
+          "description": "Dirige una manada de lobos y sobrevive en una aventura táctica de pixel art.",
+          "overview": "Dirige una manada de lobos y sobrevive en una aventura táctica de pixel art.",
+          "features": []
+        }
+      },
+      "distributionLinks": [],
+      "id": "alphaPack",
+      "slug": "alphaPack",
+      "description": "Lead a pack of wolves and survive in a tactical pixel-art adventure.",
+      "privacyPolicy": null,
+      "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/alpha-pack/cover.webp",
+      "storeLinks": {
+        "appStore": null,
+        "googlePlay": null,
+        "itch": "https://fatcatgamestudio.itch.io/alpha-pack",
+        "youtube": null,
+        "all": [
+          {
+            "label": "itch.io",
+            "platform": "Web",
+            "url": "https://fatcatgamestudio.itch.io/alpha-pack"
           }
         ]
       }

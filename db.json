@@ -177,7 +177,8 @@
       "order": 30,
       "genre": "Motion-control maze",
       "platforms": [
-        "Android"
+        "Android",
+        "iOS"
       ],
       "localized": {
         "en-US": {
@@ -222,8 +223,8 @@
           "kind": "gameplay"
         }
       ],
-      "iosStatus": "hidden",
-      "iosUrl": null,
+      "iosStatus": "live",
+      "iosUrl": "https://apps.apple.com/app/id6785747454",
       "distributionLinks": [],
       "id": "lazyLovers",
       "slug": "lazyLovers",
@@ -231,7 +232,7 @@
       "privacyPolicy": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/lazylovers/",
       "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/snuggle-sloths/icon.webp",
       "storeLinks": {
-        "appStore": null,
+        "appStore": "https://apps.apple.com/app/id6785747454",
         "googlePlay": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.LazyLovers",
         "itch": null,
         "youtube": null,
@@ -240,6 +241,11 @@
             "label": "Google Play",
             "platform": "Android",
             "url": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.LazyLovers"
+          },
+          {
+            "label": "App Store",
+            "platform": "iOS",
+            "url": "https://apps.apple.com/app/id6785747454"
           }
         ]
       }

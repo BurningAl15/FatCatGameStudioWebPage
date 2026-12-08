@@ -433,7 +433,9 @@
       "genre": "Casual · educational",
       "platforms": [
         "Android",
-        "Web"
+        "iOS",
+        "Web",
+        "macOS"
       ],
       "localized": {
         "en-US": {
@@ -478,16 +480,23 @@
           "kind": "gameplay"
         }
       ],
-      "iosStatus": "hidden",
-      "iosUrl": null,
-      "distributionLinks": [],
+      "iosStatus": "live",
+      "iosUrl": "https://apps.apple.com/app/id6838020319",
+      "distributionLinks": [
+        {
+          "platform": "macOS",
+          "label": "Mac App Store",
+          "status": "live",
+          "url": "https://apps.apple.com/app/id6838020319"
+        }
+      ],
       "id": "slothysCafe",
       "slug": "slothysCafe",
       "description": "Learn equivalent fractions by preparing café orders and playing visual fraction activities.",
       "privacyPolicy": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/slothyscafe/",
       "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-cafe/icon-current.webp",
       "storeLinks": {
-        "appStore": null,
+        "appStore": "https://apps.apple.com/app/id6838020319",
         "googlePlay": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.SlothysCafe",
         "itch": "https://fatcatgamestudio.itch.io/slothys-cafe",
         "youtube": null,
@@ -501,9 +510,21 @@
             "label": "itch.io",
             "platform": "Web",
             "url": "https://fatcatgamestudio.itch.io/slothys-cafe"
+          },
+          {
+            "label": "App Store",
+            "platform": "iOS",
+            "url": "https://apps.apple.com/app/id6838020319"
+          },
+          {
+            "label": "Mac App Store",
+            "platform": "macOS",
+            "url": "https://apps.apple.com/app/id6838020319"
           }
         ]
-      }
+      },
+      "macStatus": "live",
+      "macUrl": "https://apps.apple.com/app/id6838020319"
     },
     {
       "name": "Memorama: Match the Runes",

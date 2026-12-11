@@ -1,40 +1,34 @@
 {
-  "updatedAt": "2026-11-17T00:00:00Z",
+  "updatedAt": "2026-12-11T17:13:53.304Z",
   "games": [
     {
       "name": "Mix2Word",
       "enabled": true,
       "order": 10,
-      "genre": "Word puzzle",
+      "genre": "Word Puzzle",
       "platforms": [
         "Android"
       ],
       "localized": {
         "en-US": {
           "name": "Mix2Word",
-          "tagline": "Two pictures. One word to uncover.",
-          "description": "A mobile and web puzzle where two images hint at a word you build from the available letters.",
-          "overview": "Each level presents two images that point to one word or idea. Use the available letters to solve it, then move through short challenges with progressively greater difficulty.",
-          "features": [
-            "Solve a word from two picture clues",
-            "Build the answer with a pool of letters",
-            "Play short levels with progressive difficulty"
-          ]
+          "tagline": "Connect two picture clues, build the answer from letters and grow your vocabulary.",
+          "description": "Connect two picture clues, build the answer from letters and grow your vocabulary.",
+          "overview": "Connect two picture clues, build the answer from letters and grow your vocabulary.",
+          "features": []
         },
         "es-ES": {
           "name": "Mix2Word",
-          "tagline": "Dos imágenes. Una palabra por descubrir.",
-          "description": "Un juego de puzles para móvil y web donde dos imágenes dan pistas de una palabra que formas con las letras disponibles.",
-          "overview": "Cada nivel presenta dos imágenes que apuntan a una palabra o idea. Usa las letras disponibles para resolverla y avanza por retos breves de dificultad progresiva.",
-          "features": [
-            "Descifra una palabra a partir de dos imágenes",
-            "Forma la respuesta con un conjunto de letras",
-            "Avanza por niveles cortos de dificultad progresiva"
-          ]
+          "tagline": "Conecta dos imágenes, forma la respuesta con letras y amplía tu vocabulario.",
+          "description": "Conecta dos imágenes, forma la respuesta con letras y amplía tu vocabulario.",
+          "overview": "Conecta dos imágenes, forma la respuesta con letras y amplía tu vocabulario.",
+          "features": []
         }
       },
+      "iosStatus": "not_submitted",
       "androidStatus": "live",
       "webStatus": "not_submitted",
+      "iosUrl": null,
       "androidUrl": "https://play.google.com/store/apps/details?id=com.FatCatGame.Mix2Word",
       "webUrl": null,
       "iconUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/Mix2WordIcon.webp",
@@ -44,33 +38,15 @@
         "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/mix2word/2.webp",
         "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/mix2word/3.webp"
       ],
-      "privacyUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/mix2word/",
+      "media": [],
+      "privacyUrl": null,
       "itchUrl": null,
       "trailerUrl": null,
-      "media": [
-        {
-          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/mix2word/1.webp",
-          "platform": "Android",
-          "kind": "gameplay"
-        },
-        {
-          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/mix2word/2.webp",
-          "platform": "Android",
-          "kind": "gameplay"
-        },
-        {
-          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/mix2word/3.webp",
-          "platform": "Android",
-          "kind": "gameplay"
-        }
-      ],
-      "iosStatus": "hidden",
-      "iosUrl": null,
       "distributionLinks": [],
-      "id": "mix2word",
-      "slug": "mix2word",
-      "description": "A mobile and web puzzle where two images hint at a word you build from the available letters.",
-      "privacyPolicy": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/mix2word/",
+      "id": "mix2Word",
+      "slug": "mix2Word",
+      "description": "Connect two picture clues, build the answer from letters and grow your vocabulary.",
+      "privacyPolicy": null,
       "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/Mix2WordIcon.webp",
       "storeLinks": {
         "appStore": null,
@@ -90,36 +66,30 @@
       "name": "Pig Year: Food Fight",
       "enabled": true,
       "order": 20,
-      "genre": "Arcade · action",
+      "genre": "Casual Party Game",
       "platforms": [
         "Android"
       ],
       "localized": {
         "en-US": {
           "name": "Pig Year: Food Fight",
-          "tagline": "A playful food fight with a chaotic streak.",
-          "description": "A fast-paced food-fight game with colorful characters and quick matches.",
-          "overview": "Join the FatCat and Slothy universe for lively food battles between its characters. The action is quick, visual and built around short, playful matches.",
-          "features": [
-            "Fast-paced food-fight matches",
-            "A colorful cast of characters",
-            "Short, playful mobile sessions"
-          ]
+          "tagline": "Challenge a friend or play solo in quick food-eating races starring playful pigs.",
+          "description": "Challenge a friend or play solo in quick food-eating races starring playful pigs.",
+          "overview": "Challenge a friend or play solo in quick food-eating races starring playful pigs.",
+          "features": []
         },
         "es-ES": {
           "name": "Pig Year: Food Fight",
-          "tagline": "Una batalla de comida con mucho caos y diversión.",
-          "description": "Un juego de batallas de comida rápidas protagonizado por personajes coloridos.",
-          "overview": "Entra al universo de FatCat y Slothy para participar en batallas de comida entre sus personajes. La acción es rápida, visual y pensada para partidas breves y divertidas.",
-          "features": [
-            "Partidas rápidas de batalla de comida",
-            "Un elenco colorido de personajes",
-            "Sesiones móviles breves y divertidas"
-          ]
+          "tagline": "Compite a solas o con alguien más en carreras rápidas de comida con cerditos.",
+          "description": "Compite a solas o con alguien más en carreras rápidas de comida con cerditos.",
+          "overview": "Compite a solas o con alguien más en carreras rápidas de comida con cerditos.",
+          "features": []
         }
       },
+      "iosStatus": "not_submitted",
       "androidStatus": "live",
       "webStatus": "not_submitted",
+      "iosUrl": null,
       "androidUrl": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.PigYearFF",
       "webUrl": null,
       "iconUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/PigYearLogo.webp",
@@ -129,33 +99,15 @@
         "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/pig-year-food-fight/1.webp",
         "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/pig-year-food-fight/2.webp"
       ],
-      "privacyUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/pigyear/",
+      "media": [],
+      "privacyUrl": null,
       "itchUrl": null,
       "trailerUrl": null,
-      "media": [
-        {
-          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/pig-year-food-fight/0_1.webp",
-          "platform": "General",
-          "kind": "artwork"
-        },
-        {
-          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/pig-year-food-fight/1.webp",
-          "platform": "Android",
-          "kind": "gameplay"
-        },
-        {
-          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/pig-year-food-fight/2.webp",
-          "platform": "Android",
-          "kind": "gameplay"
-        }
-      ],
-      "iosStatus": "hidden",
-      "iosUrl": null,
       "distributionLinks": [],
       "id": "pigYearFoodFight",
       "slug": "pigYearFoodFight",
-      "description": "A fast-paced food-fight game with colorful characters and quick matches.",
-      "privacyPolicy": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/pigyear/",
+      "description": "Challenge a friend or play solo in quick food-eating races starring playful pigs.",
+      "privacyPolicy": null,
       "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/PigYearLogo.webp",
       "storeLinks": {
         "appStore": null,
@@ -177,8 +129,8 @@
       "order": 30,
       "genre": "Motion-control maze",
       "platforms": [
-        "Android",
-        "iOS"
+        "iOS",
+        "Android"
       ],
       "localized": {
         "en-US": {
@@ -204,48 +156,59 @@
           ]
         }
       },
+      "iosStatus": "live",
       "androidStatus": "live",
       "webStatus": "not_submitted",
+      "iosUrl": "https://apps.apple.com/pe/app/snuggle-sloths/id6785747454",
       "androidUrl": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.LazyLovers",
       "webUrl": null,
-      "iconUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/snuggle-sloths/icon.webp",
-      "coverUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/snuggle-sloths/cover.webp",
+      "iconUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/LazyLovers.webp",
+      "coverUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/LazyLovers.webp",
       "screenshots": [
-        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/snuggle-sloths/1.webp"
+        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/lazy-lovers/0.webp",
+        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/lazy-lovers/1.webp",
+        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/lazy-lovers/2.webp"
+      ],
+      "media": [
+        {
+          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/lazy-lovers/0.webp",
+          "platform": "Android",
+          "kind": "collage"
+        },
+        {
+          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/lazy-lovers/1.webp",
+          "platform": "Android",
+          "kind": "gameplay"
+        },
+        {
+          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/lazy-lovers/2.webp",
+          "platform": "Android",
+          "kind": "gameplay"
+        }
       ],
       "privacyUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/lazylovers/",
       "itchUrl": null,
       "trailerUrl": null,
-      "media": [
-        {
-          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/snuggle-sloths/1.webp",
-          "platform": "General",
-          "kind": "gameplay"
-        }
-      ],
-      "iosStatus": "live",
-      "iosUrl": "https://apps.apple.com/app/id6785747454",
-      "distributionLinks": [],
-      "id": "lazyLovers",
-      "slug": "lazyLovers",
+      "id": "snuggleSloths",
+      "slug": "snuggleSloths",
       "description": "A mobile maze game where you tilt your phone to guide a sloth through hazards and toward his girlfriend.",
       "privacyPolicy": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/lazylovers/",
-      "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/snuggle-sloths/icon.webp",
+      "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/LazyLovers.webp",
       "storeLinks": {
-        "appStore": "https://apps.apple.com/app/id6785747454",
+        "appStore": "https://apps.apple.com/pe/app/snuggle-sloths/id6785747454",
         "googlePlay": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.LazyLovers",
         "itch": null,
         "youtube": null,
         "all": [
           {
+            "label": "App Store",
+            "platform": "iOS",
+            "url": "https://apps.apple.com/pe/app/snuggle-sloths/id6785747454"
+          },
+          {
             "label": "Google Play",
             "platform": "Android",
             "url": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.LazyLovers"
-          },
-          {
-            "label": "App Store",
-            "platform": "iOS",
-            "url": "https://apps.apple.com/app/id6785747454"
           }
         ]
       }
@@ -254,8 +217,9 @@
       "name": "Slothy's Pizza Master",
       "enabled": true,
       "order": 40,
-      "genre": "Educational · fractions",
+      "genre": "Educational · Math Games",
       "platforms": [
+        "iOS",
         "Android",
         "Web"
       ],
@@ -264,7 +228,7 @@
           "name": "Slothy's Pizza Master",
           "tagline": "Learn fractions, one pizza order at a time.",
           "description": "An educational fractions game where you run a pizzeria, prepare orders and solve interactive mini-games.",
-          "overview": "Join Slothy in a pizzeria where making and serving orders leads into playful fraction challenges. Cooking, customer requests and math are part of the same casual game flow.",
+          "overview": "Join Slothy in a pizzeria where preparing and serving orders leads into playful fraction challenges. Cooking, customer requests and mathematics come together in hands-on activities.",
           "features": [
             "Prepare pizzas and complete customer orders",
             "Practice fractions through interactive mini-games",
@@ -288,13 +252,13 @@
       "androidUrl": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.PizzaMaster",
       "webUrl": "https://fatcatgamestudio.itch.io/pizza-master",
       "iconUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/PizzaMasterLogo.webp",
-      "coverUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-pizza-master/cover-current.webp",
+      "coverUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/PizzaMasterLogo.webp",
       "screenshots": [
         "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-pizza-master/1.webp",
         "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-pizza-master/2.webp",
         "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-pizza-master/3.webp"
       ],
-      "privacyUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/pizzamaster/",
+      "privacyUrl": null,
       "itchUrl": "https://fatcatgamestudio.itch.io/pizza-master",
       "trailerUrl": "https://youtu.be/5XpLHl2ZkQQ",
       "media": [
@@ -314,20 +278,25 @@
           "kind": "gameplay"
         }
       ],
-      "iosStatus": "hidden",
-      "iosUrl": null,
+      "iosStatus": "live",
+      "iosUrl": "https://apps.apple.com/pe/app/slothys-pizza-master/id6839907014?l=en-GB",
       "distributionLinks": [],
       "id": "slothysPizzaMaster",
       "slug": "slothysPizzaMaster",
       "description": "An educational fractions game where you run a pizzeria, prepare orders and solve interactive mini-games.",
-      "privacyPolicy": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/pizzamaster/",
+      "privacyPolicy": null,
       "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/PizzaMasterLogo.webp",
       "storeLinks": {
-        "appStore": null,
+        "appStore": "https://apps.apple.com/pe/app/slothys-pizza-master/id6839907014?l=en-GB",
         "googlePlay": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.PizzaMaster",
         "itch": "https://fatcatgamestudio.itch.io/pizza-master",
         "youtube": "https://youtu.be/5XpLHl2ZkQQ",
         "all": [
+          {
+            "label": "App Store",
+            "platform": "iOS",
+            "url": "https://apps.apple.com/pe/app/slothys-pizza-master/id6839907014?l=en-GB"
+          },
           {
             "label": "Google Play",
             "platform": "Android",
@@ -345,8 +314,9 @@
       "name": "Slothy's Bakery",
       "enabled": true,
       "order": 50,
-      "genre": "Educational · fractions",
+      "genre": "Educational · Math Games",
       "platforms": [
+        "iOS",
         "Android",
         "Web"
       ],
@@ -378,14 +348,14 @@
       "webStatus": "live",
       "androidUrl": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.SlothysBakery",
       "webUrl": "https://fatcatgamestudio.itch.io/slothys-bakery",
-      "iconUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-bakery/icon-current.webp",
-      "coverUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-bakery/icon-current.webp",
+      "iconUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/LogoSlothysBakery.webp",
+      "coverUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/LogoSlothysBakery.webp",
       "screenshots": [
         "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-bakery/0_1.webp",
         "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-bakery/1.webp",
         "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-bakery/2.webp"
       ],
-      "privacyUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/slothysbakery/",
+      "privacyUrl": null,
       "itchUrl": "https://fatcatgamestudio.itch.io/slothys-bakery",
       "trailerUrl": null,
       "media": [
@@ -405,20 +375,25 @@
           "kind": "gameplay"
         }
       ],
-      "iosStatus": "hidden",
-      "iosUrl": null,
+      "iosStatus": "live",
+      "iosUrl": "https://apps.apple.com/pe/app/slothys-bakery/id6839907319?l=en-GB",
       "distributionLinks": [],
       "id": "slothysBakery",
       "slug": "slothysBakery",
       "description": "A kid-friendly bakery game with recipes, customer orders and fractions woven into everyday play.",
-      "privacyPolicy": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/slothysbakery/",
-      "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-bakery/icon-current.webp",
+      "privacyPolicy": null,
+      "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/LogoSlothysBakery.webp",
       "storeLinks": {
-        "appStore": null,
+        "appStore": "https://apps.apple.com/pe/app/slothys-bakery/id6839907319?l=en-GB",
         "googlePlay": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.SlothysBakery",
         "itch": "https://fatcatgamestudio.itch.io/slothys-bakery",
         "youtube": null,
         "all": [
+          {
+            "label": "App Store",
+            "platform": "iOS",
+            "url": "https://apps.apple.com/pe/app/slothys-bakery/id6839907319?l=en-GB"
+          },
           {
             "label": "Google Play",
             "platform": "Android",
@@ -436,19 +411,18 @@
       "name": "Slothy's Café",
       "enabled": true,
       "order": 60,
-      "genre": "Casual · educational",
+      "genre": "Educational · Math Games",
       "platforms": [
-        "Android",
         "iOS",
-        "Web",
-        "macOS"
+        "Android",
+        "Web"
       ],
       "localized": {
         "en-US": {
           "name": "Slothy's Café",
           "tagline": "Explore equivalent fractions with Slothy.",
-          "description": "Learn equivalent fractions by preparing café orders and playing visual fraction activities.",
-          "overview": "Join Slothy in the café to explore equal parts, equivalent fractions and comparisons through playful activities.",
+          "description": "Explore equivalent fractions through visual café activities and comparisons.",
+          "overview": "Join Slothy in the café and explore equal parts, equivalent fractions and comparisons through visual activities and everyday orders.",
           "features": [
             "Divide food into equal parts",
             "Build orders using equivalent fractions",
@@ -471,42 +445,40 @@
       "webStatus": "live",
       "androidUrl": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.SlothysCafe",
       "webUrl": "https://fatcatgamestudio.itch.io/slothys-cafe",
-      "iconUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-cafe/icon-current.webp",
-      "coverUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-cafe/icon-current.webp",
+      "iconUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/SlothysLogo.webp",
+      "coverUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/SlothysLogo.webp",
       "screenshots": [
-        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-cafe/practice-current.webp"
+        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-cafe/1.webp"
       ],
-      "privacyUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/slothyscafe/",
+      "privacyUrl": null,
       "itchUrl": "https://fatcatgamestudio.itch.io/slothys-cafe",
       "trailerUrl": null,
       "media": [
         {
-          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-cafe/practice-current.webp",
+          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-cafe/1.webp",
           "platform": "General",
           "kind": "gameplay"
         }
       ],
       "iosStatus": "live",
-      "iosUrl": "https://apps.apple.com/app/id6838020319",
-      "distributionLinks": [
-        {
-          "platform": "macOS",
-          "label": "Mac App Store",
-          "status": "live",
-          "url": "https://apps.apple.com/app/id6838020319"
-        }
-      ],
+      "iosUrl": "https://apps.apple.com/pe/app/slothys-caf%C3%A9-learn-fractions/id6838020319?l=en-GB",
+      "distributionLinks": [],
       "id": "slothysCafe",
       "slug": "slothysCafe",
-      "description": "Learn equivalent fractions by preparing café orders and playing visual fraction activities.",
-      "privacyPolicy": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/slothyscafe/",
-      "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-cafe/icon-current.webp",
+      "description": "Explore equivalent fractions through visual café activities and comparisons.",
+      "privacyPolicy": null,
+      "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/SlothysLogo.webp",
       "storeLinks": {
-        "appStore": "https://apps.apple.com/app/id6838020319",
+        "appStore": "https://apps.apple.com/pe/app/slothys-caf%C3%A9-learn-fractions/id6838020319?l=en-GB",
         "googlePlay": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.SlothysCafe",
         "itch": "https://fatcatgamestudio.itch.io/slothys-cafe",
         "youtube": null,
         "all": [
+          {
+            "label": "App Store",
+            "platform": "iOS",
+            "url": "https://apps.apple.com/pe/app/slothys-caf%C3%A9-learn-fractions/id6838020319?l=en-GB"
+          },
           {
             "label": "Google Play",
             "platform": "Android",
@@ -516,56 +488,38 @@
             "label": "itch.io",
             "platform": "Web",
             "url": "https://fatcatgamestudio.itch.io/slothys-cafe"
-          },
-          {
-            "label": "App Store",
-            "platform": "iOS",
-            "url": "https://apps.apple.com/app/id6838020319"
-          },
-          {
-            "label": "Mac App Store",
-            "platform": "macOS",
-            "url": "https://apps.apple.com/app/id6838020319"
           }
         ]
-      },
-      "macStatus": "live",
-      "macUrl": "https://apps.apple.com/app/id6838020319"
+      }
     },
     {
       "name": "Memorama: Match the Runes",
       "enabled": true,
       "order": 70,
-      "genre": "Memory puzzle",
+      "genre": "Memory Game",
       "platforms": [
         "Android"
       ],
       "localized": {
         "en-US": {
           "name": "Memorama: Match the Runes",
-          "tagline": "Turn over runes. Find every matching pair.",
-          "description": "A rune-themed memory game where you flip cards and find matching pairs.",
-          "overview": "Reveal rune-inscribed cards, remember where each symbol appears and match the pairs. The simple, focused format is made for short casual sessions.",
-          "features": [
-            "Flip cards to reveal rune symbols",
-            "Remember positions and match pairs",
-            "Play a quick, focused memory puzzle"
-          ]
+          "tagline": "Find matching rune tiles in a classic memory challenge.",
+          "description": "Find matching rune tiles in a classic memory challenge.",
+          "overview": "Find matching rune tiles in a classic memory challenge.",
+          "features": []
         },
         "es-ES": {
           "name": "Memorama: Match the Runes",
-          "tagline": "Voltea las runas y encuentra todas las parejas.",
-          "description": "Un juego de memoria con temática de runas en el que volteas cartas y encuentras parejas.",
-          "overview": "Descubre las cartas con runas, recuerda dónde aparece cada símbolo y forma las parejas. Su formato sencillo y directo está pensado para partidas casuales y breves.",
-          "features": [
-            "Voltea las cartas para revelar símbolos rúnicos",
-            "Recuerda las posiciones y encuentra las parejas",
-            "Juega un puzle de memoria breve y enfocado"
-          ]
+          "tagline": "Encuentra las runas iguales en un juego clásico de memoria.",
+          "description": "Encuentra las runas iguales en un juego clásico de memoria.",
+          "overview": "Encuentra las runas iguales en un juego clásico de memoria.",
+          "features": []
         }
       },
+      "iosStatus": "not_submitted",
       "androidStatus": "live",
       "webStatus": "not_submitted",
+      "iosUrl": null,
       "androidUrl": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.MatchTheRunes",
       "webUrl": null,
       "iconUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/MatchTheRunes.webp",
@@ -575,33 +529,15 @@
         "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/match-the-runes/2.webp",
         "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/match-the-runes/3.webp"
       ],
-      "privacyUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/matchtherunes/",
+      "media": [],
+      "privacyUrl": null,
       "itchUrl": null,
       "trailerUrl": null,
-      "media": [
-        {
-          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/match-the-runes/1.webp",
-          "platform": "Android",
-          "kind": "collage"
-        },
-        {
-          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/match-the-runes/2.webp",
-          "platform": "Android",
-          "kind": "gameplay"
-        },
-        {
-          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/match-the-runes/3.webp",
-          "platform": "Android",
-          "kind": "gameplay"
-        }
-      ],
-      "iosStatus": "hidden",
-      "iosUrl": null,
       "distributionLinks": [],
-      "id": "matchTheRunes",
-      "slug": "matchTheRunes",
-      "description": "A rune-themed memory game where you flip cards and find matching pairs.",
-      "privacyPolicy": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/matchtherunes/",
+      "id": "memoramaMatchTheRunes",
+      "slug": "memoramaMatchTheRunes",
+      "description": "Find matching rune tiles in a classic memory challenge.",
+      "privacyPolicy": null,
       "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/MatchTheRunes.webp",
       "storeLinks": {
         "appStore": null,
@@ -618,49 +554,50 @@
       }
     },
     {
-      "name": "Fox’s Tale",
+      "name": "Fox's Tale",
       "enabled": true,
       "order": 80,
-      "genre": "Platformer",
+      "genre": "2D Platformer",
       "platforms": [
         "Web"
       ],
-      "iosStatus": "hidden",
-      "iosUrl": null,
-      "androidStatus": "hidden",
-      "androidUrl": null,
-      "webStatus": "live",
-      "webUrl": "https://fatcatgamestudio.itch.io/foxs-tale",
-      "itchUrl": "https://fatcatgamestudio.itch.io/foxs-tale",
-      "trailerUrl": null,
-      "privacyUrl": null,
-      "iconUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/foxs-tale/icon.webp",
-      "coverUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/foxs-tale/cover.webp",
-      "screenshots": [
-        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/foxs-tale/1.webp"
-      ],
       "localized": {
         "en-US": {
-          "name": "Fox’s Tale",
-          "tagline": "Explore a pixel-art world as a fox in this platforming adventure.",
-          "description": "Explore a pixel-art world as a fox in this platforming adventure.",
-          "overview": "Explore a pixel-art world as a fox in this platforming adventure.",
+          "name": "Fox's Tale",
+          "tagline": "Guide a pixel-art fox through platforming levels filled with hazards and collectibles. This is an early web prototype.",
+          "description": "Guide a pixel-art fox through platforming levels filled with hazards and collectibles. This is an early web prototype.",
+          "overview": "Guide a pixel-art fox through platforming levels filled with hazards and collectibles. This is an early web prototype.",
           "features": []
         },
         "es-ES": {
-          "name": "Fox’s Tale",
-          "tagline": "Explora un mundo de pixel art con un zorro en esta aventura de plataformas.",
-          "description": "Explora un mundo de pixel art con un zorro en esta aventura de plataformas.",
-          "overview": "Explora un mundo de pixel art con un zorro en esta aventura de plataformas.",
+          "name": "Fox's Tale",
+          "tagline": "Guía a un zorro pixel art por niveles con obstáculos y coleccionables. Es un prototipo web inicial.",
+          "description": "Guía a un zorro pixel art por niveles con obstáculos y coleccionables. Es un prototipo web inicial.",
+          "overview": "Guía a un zorro pixel art por niveles con obstáculos y coleccionables. Es un prototipo web inicial.",
           "features": []
         }
       },
+      "iosStatus": "not_submitted",
+      "androidStatus": "not_submitted",
+      "webStatus": "live",
+      "iosUrl": null,
+      "androidUrl": null,
+      "webUrl": "https://fatcatgamestudio.itch.io/foxs-tale",
+      "iconUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/foxs-tale/cover.webp",
+      "coverUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/foxs-tale/cover.webp",
+      "screenshots": [
+        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/foxs-tale/cover.webp"
+      ],
+      "media": [],
+      "privacyUrl": null,
+      "itchUrl": "https://fatcatgamestudio.itch.io/foxs-tale",
+      "trailerUrl": null,
       "distributionLinks": [],
       "id": "foxsTale",
       "slug": "foxsTale",
-      "description": "Explore a pixel-art world as a fox in this platforming adventure.",
+      "description": "Guide a pixel-art fox through platforming levels filled with hazards and collectibles. This is an early web prototype.",
       "privacyPolicy": null,
-      "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/foxs-tale/icon.webp",
+      "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/foxs-tale/cover.webp",
       "storeLinks": {
         "appStore": null,
         "googlePlay": null,
@@ -679,46 +616,47 @@
       "name": "Alpha Pack",
       "enabled": true,
       "order": 90,
-      "genre": "Survival",
+      "genre": "Survival Roguelite",
       "platforms": [
         "Web"
-      ],
-      "iosStatus": "hidden",
-      "iosUrl": null,
-      "androidStatus": "hidden",
-      "androidUrl": null,
-      "webStatus": "live",
-      "webUrl": "https://fatcatgamestudio.itch.io/alpha-pack",
-      "itchUrl": "https://fatcatgamestudio.itch.io/alpha-pack",
-      "trailerUrl": null,
-      "privacyUrl": null,
-      "iconUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/alpha-pack/cover.webp",
-      "coverUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/alpha-pack/cover.webp",
-      "screenshots": [
-        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/alpha-pack/1.webp"
       ],
       "localized": {
         "en-US": {
           "name": "Alpha Pack",
-          "tagline": "Lead a pack of wolves and survive in a tactical pixel-art adventure.",
-          "description": "Lead a pack of wolves and survive in a tactical pixel-art adventure.",
-          "overview": "Lead a pack of wolves and survive in a tactical pixel-art adventure.",
+          "tagline": "Lead a pack of wolves, hunt and survive in a pixel-art world. The browser build is an early version.",
+          "description": "Lead a pack of wolves, hunt and survive in a pixel-art world. The browser build is an early version.",
+          "overview": "Lead a pack of wolves, hunt and survive in a pixel-art world. The browser build is an early version.",
           "features": []
         },
         "es-ES": {
           "name": "Alpha Pack",
-          "tagline": "Dirige una manada de lobos y sobrevive en una aventura táctica de pixel art.",
-          "description": "Dirige una manada de lobos y sobrevive en una aventura táctica de pixel art.",
-          "overview": "Dirige una manada de lobos y sobrevive en una aventura táctica de pixel art.",
+          "tagline": "Dirige una manada de lobos, caza y sobrevive en un mundo pixel art. La versión web es inicial.",
+          "description": "Dirige una manada de lobos, caza y sobrevive en un mundo pixel art. La versión web es inicial.",
+          "overview": "Dirige una manada de lobos, caza y sobrevive en un mundo pixel art. La versión web es inicial.",
           "features": []
         }
       },
+      "iosStatus": "not_submitted",
+      "androidStatus": "not_submitted",
+      "webStatus": "live",
+      "iosUrl": null,
+      "androidUrl": null,
+      "webUrl": "https://fatcatgamestudio.itch.io/alpha-pack",
+      "iconUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/alpha-pack/cover.jpg",
+      "coverUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/alpha-pack/cover.jpg",
+      "screenshots": [
+        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/alpha-pack/cover.jpg"
+      ],
+      "media": [],
+      "privacyUrl": null,
+      "itchUrl": "https://fatcatgamestudio.itch.io/alpha-pack",
+      "trailerUrl": null,
       "distributionLinks": [],
       "id": "alphaPack",
       "slug": "alphaPack",
-      "description": "Lead a pack of wolves and survive in a tactical pixel-art adventure.",
+      "description": "Lead a pack of wolves, hunt and survive in a pixel-art world. The browser build is an early version.",
       "privacyPolicy": null,
-      "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/alpha-pack/cover.webp",
+      "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/alpha-pack/cover.jpg",
       "storeLinks": {
         "appStore": null,
         "googlePlay": null,
@@ -731,6 +669,169 @@
             "url": "https://fatcatgamestudio.itch.io/alpha-pack"
           }
         ]
+      }
+    },
+    {
+      "name": "Cover It With Chocolate",
+      "enabled": true,
+      "order": 95,
+      "genre": "Puzzle",
+      "platforms": [],
+      "localized": {
+        "en-US": {
+          "name": "Cover It With Chocolate",
+          "tagline": "A cozy path-planning puzzle made of chocolate and wafers.",
+          "description": "Guide a chocolate truffle across each board and plan a route that covers every wafer.",
+          "overview": "Choose Relax, Time Attack, or Reach Goal. Plan around directional arrows, paired portals, and double-chocolate tiles, or create and test your own levels in the local editor.",
+          "features": [
+            "Three ways to play: Relax, Time Attack, and Reach Goal",
+            "Special tiles, portals, undo, and dead-end feedback",
+            "Create, solve-check, playtest, and save custom levels locally"
+          ]
+        },
+        "es-ES": {
+          "name": "Cover It With Chocolate",
+          "tagline": "Un acogedor puzle de rutas, chocolate y obleas.",
+          "description": "Guía una trufa de chocolate por cada tablero y planea una ruta que cubra todas las obleas.",
+          "overview": "Elige Relax, Contrarreloj o Llega a la meta. Planea alrededor de flechas, portales emparejados y casillas de doble chocolate, o crea y prueba tus propios niveles en el editor local.",
+          "features": [
+            "Tres formas de jugar: Relax, Contrarreloj y Llega a la meta",
+            "Casillas especiales, portales, deshacer y aviso de callejón sin salida",
+            "Crea niveles, comprueba si tienen solución, pruébalos y guárdalos localmente"
+          ]
+        }
+      },
+      "iosStatus": "not_submitted",
+      "androidStatus": "not_submitted",
+      "webStatus": "not_submitted",
+      "iosUrl": null,
+      "androidUrl": null,
+      "webUrl": null,
+      "distributionLinks": [],
+      "iconUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/cover-it-with-chocolate/icon.webp",
+      "coverUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/cover-it-with-chocolate/cover.webp",
+      "screenshots": [
+        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/cover-it-with-chocolate/gameplay-arrows.webp",
+        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/cover-it-with-chocolate/gameplay-portals.webp",
+        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/cover-it-with-chocolate/gameplay-reach-goal.webp",
+        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/cover-it-with-chocolate/level-complete.webp",
+        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/cover-it-with-chocolate/level-selector.webp",
+        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/cover-it-with-chocolate/start-screen.webp"
+      ],
+      "privacyUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/the-chocolate-way/",
+      "itchUrl": null,
+      "trailerUrl": null,
+      "media": [
+        {
+          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/cover-it-with-chocolate/gameplay-arrows.webp",
+          "platform": "Android",
+          "kind": "gameplay"
+        },
+        {
+          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/cover-it-with-chocolate/gameplay-portals.webp",
+          "platform": "Android",
+          "kind": "gameplay"
+        },
+        {
+          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/cover-it-with-chocolate/gameplay-reach-goal.webp",
+          "platform": "Android",
+          "kind": "gameplay"
+        },
+        {
+          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/cover-it-with-chocolate/level-complete.webp",
+          "platform": "Android",
+          "kind": "gameplay"
+        },
+        {
+          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/cover-it-with-chocolate/level-selector.webp",
+          "platform": "Android",
+          "kind": "collage"
+        },
+        {
+          "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/cover-it-with-chocolate/start-screen.webp",
+          "platform": "Android",
+          "kind": "collage"
+        }
+      ],
+      "privacyProfile": {
+        "status": "published",
+        "reviewedAt": "2026-12-11",
+        "locales": {
+          "en-US": {
+            "intro": "This notice is based on a review of the current Cover It With Chocolate project source on December 11, 2026. The Android and iOS test builds and production service configuration have not been independently verified to match that source.",
+            "sections": [
+              {
+                "title": "Information stored on your device",
+                "body": "The game stores progress and preferences locally. Custom levels and the community catalogue cache are also stored on the device. Level share codes contain the level title and grid layout; the game creates a code only when you choose to share or copy it. Local data remains until you clear the app data or uninstall the game."
+              },
+              {
+                "title": "Network requests and service providers",
+                "body": "When you open More Games, the app requests the public FatCat game catalogue hosted by Vercel so it can show current game links. This request does not intentionally include an account ID or email address. The hosting provider may process standard connection data needed to serve the request. If you open a store link, the selected store receives your request under its own privacy terms. The reviewed game source does not initialize advertising, in-app purchases, crash reporting or analytics."
+              },
+              {
+                "title": "Optional community features",
+                "body": "The source includes an optional Supabase connection for publishing and browsing community-created levels and recording level plays or likes. No Supabase URL or key was configured in the project scenes reviewed for this notice, so those requests are not active in that configuration. If this feature is enabled in a release, the level title, author label, grid layout, mode and level ID may be sent to Supabase. No account or chat flow was found in the reviewed source. Remote retention and deletion behavior must be confirmed for any production backend; the reviewed game has no in-game remote-level deletion flow."
+              },
+              {
+                "title": "Sharing and deletion",
+                "body": "You can delete local game data through your device settings or uninstall the game. If you share a level code, it is sent only through the sharing option you select, and the receiving app or person handles it under their own terms. To ask about information submitted to a community backend in a build where it is enabled, contact FatCat Game Studio. A backend deletion request may depend on the configured service and cannot be performed by clearing local app data."
+              },
+              {
+                "title": "Children and age rating",
+                "body": "The game is a puzzle title. Its final store age ratings and audience declarations are still pending. Custom levels are local by default. The optional online community feature is not configured in the reviewed project scenes and must be rechecked for moderation, reporting and child-safety requirements before activation."
+              }
+            ]
+          },
+          "es-ES": {
+            "intro": "Este aviso se basa en una revisión del código fuente actual de Cover It With Chocolate realizada el 11 de diciembre de 2026. No se verificó de forma independiente que los builds de prueba de Android e iOS ni la configuración de producción coincidan con ese código.",
+            "sections": [
+              {
+                "title": "Información guardada en tu dispositivo",
+                "body": "El juego guarda localmente el progreso y las preferencias. Los niveles personalizados y la caché del catálogo de la comunidad también se guardan en el dispositivo. Los códigos para compartir niveles contienen el título y la cuadrícula; el juego los genera solo cuando eliges compartirlos o copiarlos. Los datos locales permanecen hasta que borres los datos de la app o la desinstales."
+              },
+              {
+                "title": "Conexiones de red y proveedores",
+                "body": "Al abrir «Más juegos», la app solicita el catálogo público de FatCat alojado en Vercel para mostrar enlaces actualizados. La solicitud no incluye intencionalmente un identificador de cuenta ni correo electrónico. El proveedor de alojamiento puede procesar datos técnicos estándar de conexión para responder. Si abres un enlace a una tienda, la tienda que elegiste recibe la solicitud según sus propias condiciones de privacidad. El código revisado no inicializa anuncios, compras integradas, reportes de fallos ni analítica."
+              },
+              {
+                "title": "Funciones comunitarias opcionales",
+                "body": "El código incluye una conexión opcional a Supabase para publicar y consultar niveles creados por usuarios, y registrar partidas o «me gusta». En las escenas revisadas no hay una URL ni una clave de Supabase configuradas, por lo que esas solicitudes no están activas en esa configuración. Si esta función se habilita en un build, se podrían enviar a Supabase el título del nivel, la etiqueta del autor, la cuadrícula, el modo y el identificador del nivel. En el código revisado no se encontró un flujo de cuentas ni de chat. Antes de configurar un backend de producción hay que confirmar su conservación y eliminación de datos; el juego revisado no tiene una opción interna para borrar niveles remotos."
+              },
+              {
+                "title": "Compartir y eliminar datos",
+                "body": "Puedes borrar los datos locales desde los ajustes del dispositivo o desinstalar el juego. Si compartes un código de nivel, se envía únicamente mediante la opción de compartir que elijas; la app o persona que lo recibe lo trata según sus propias condiciones. Para consultar información enviada a un backend comunitario en un build donde esté habilitado, contacta con FatCat Game Studio. Una solicitud de eliminación en un backend dependerá del servicio configurado; borrar los datos locales no la realiza."
+              },
+              {
+                "title": "Niños y clasificación por edad",
+                "body": "El juego es un puzle. La clasificación final por edad y las declaraciones de audiencia para las tiendas siguen pendientes. Los niveles personalizados son locales por defecto. La función comunitaria en línea no está configurada en las escenas revisadas y debe volver a evaluarse por moderación, reportes y seguridad infantil antes de activarla."
+              }
+            ]
+          }
+        },
+        "providers": [
+          {
+            "name": "Vercel (FatCat game catalogue)",
+            "purpose": "When the player opens More Games, the app requests the public FatCat catalogue. The request does not intentionally include an account identifier; the hosting provider may process standard connection data to serve it.",
+            "url": "https://vercel.com/legal/privacy-policy"
+          },
+          {
+            "name": "Supabase (optional community levels)",
+            "purpose": "The reviewed project scenes have no Supabase endpoint or key configured. If a future build enables this feature, it can fetch community levels and send a level title, author label, grid layout, mode and level identifier for publishing, plays or likes. Recheck the release configuration before enabling it.",
+            "url": "https://supabase.com/privacy"
+          }
+        ]
+      },
+      "id": "theChocolateWay",
+      "slug": "theChocolateWay",
+      "description": "Guide a chocolate truffle across each board and plan a route that covers every wafer.",
+      "privacyPolicy": "https://burningal15.github.io/FatCatGameStudioWebPage/privacy/the-chocolate-way/",
+      "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/cover-it-with-chocolate/icon.webp",
+      "storeLinks": {
+        "appStore": null,
+        "googlePlay": null,
+        "itch": null,
+        "youtube": null,
+        "all": []
       }
     }
   ]

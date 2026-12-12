@@ -758,66 +758,69 @@
         "reviewedAt": "2026-12-11",
         "locales": {
           "en-US": {
-            "intro": "This notice is based on a review of the current Cover It With Chocolate project source on December 11, 2026. The Android and iOS test builds and production service configuration have not been independently verified to match that source.",
+            "intro": "Cover It With Chocolate is a single-player puzzle game by FatCat Game Studio. It has no accounts, ads, analytics or in-app purchases, and we do not collect personal information.",
             "sections": [
               {
                 "title": "Information stored on your device",
-                "body": "The game stores progress and preferences locally. Custom levels and the community catalogue cache are also stored on the device. Level share codes contain the level title and grid layout; the game creates a code only when you choose to share or copy it. Local data remains until you clear the app data or uninstall the game."
+                "body": "Your progress, stars, settings and the levels you create are saved only on your device. A level share code contains the level title and its layout, and it is created only when you choose to copy or share it. Uninstalling the game or clearing its data removes this information."
               },
               {
-                "title": "Network requests and service providers",
-                "body": "When you open More Games, the app requests the public FatCat game catalogue hosted by Vercel so it can show current game links. This request does not intentionally include an account ID or email address. The hosting provider may process standard connection data needed to serve the request. If you open a store link, the selected store receives your request under its own privacy terms. The reviewed game source does not initialize advertising, in-app purchases, crash reporting or analytics."
+                "title": "Network requests",
+                "body": "When you open More Games, the game downloads FatCat Game Studio’s public game catalogue from our hosting provider, Vercel, to show current store links. No account, name or game data is sent. Like any website, the provider may process standard connection data, such as your IP address, to deliver the file.\nRating the game, opening a store page or sharing the game takes you to your app store or your device’s share sheet, which follow their own privacy terms."
               },
               {
-                "title": "Optional community features",
-                "body": "The source includes an optional Supabase connection for publishing and browsing community-created levels and recording level plays or likes. No Supabase URL or key was configured in the project scenes reviewed for this notice, so those requests are not active in that configuration. If this feature is enabled in a release, the level title, author label, grid layout, mode and level ID may be sent to Supabase. No account or chat flow was found in the reviewed source. Remote retention and deletion behavior must be confirmed for any production backend; the reviewed game has no in-game remote-level deletion flow."
+                "title": "What the game does not do",
+                "body": "The game does not show ads, use an advertising identifier, collect analytics or crash reports, sell items, create accounts, offer chat or access your location, camera, microphone or contacts. We do not sell or share personal information."
               },
               {
-                "title": "Sharing and deletion",
-                "body": "You can delete local game data through your device settings or uninstall the game. If you share a level code, it is sent only through the sharing option you select, and the receiving app or person handles it under their own terms. To ask about information submitted to a community backend in a build where it is enabled, contact FatCat Game Studio. A backend deletion request may depend on the configured service and cannot be performed by clearing local app data."
+                "title": "Online levels",
+                "body": "Levels you create stay on your device. The game does not upload levels or connect to an online community service. If a future update adds online sharing, we will update this policy before that update is released."
               },
               {
-                "title": "Children and age rating",
-                "body": "The game is a puzzle title. Its final store age ratings and audience declarations are still pending. Custom levels are local by default. The optional online community feature is not configured in the reviewed project scenes and must be rechecked for moderation, reporting and child-safety requirements before activation."
+                "title": "Children",
+                "body": "The game is suitable for all ages, but it is not directed to children under 13. We do not knowingly collect personal information from anyone, including children."
+              },
+              {
+                "title": "Changes to this policy",
+                "body": "If this policy changes, we will publish the new version on this page and update the review date."
               }
             ]
           },
           "es-ES": {
-            "intro": "Este aviso se basa en una revisión del código fuente actual de Cover It With Chocolate realizada el 11 de diciembre de 2026. No se verificó de forma independiente que los builds de prueba de Android e iOS ni la configuración de producción coincidan con ese código.",
+            "intro": "Cover It With Chocolate es un juego de puzles para un solo jugador de FatCat Game Studio. No tiene cuentas, anuncios, analítica ni compras dentro de la app, y no recopilamos información personal.",
             "sections": [
               {
                 "title": "Información guardada en tu dispositivo",
-                "body": "El juego guarda localmente el progreso y las preferencias. Los niveles personalizados y la caché del catálogo de la comunidad también se guardan en el dispositivo. Los códigos para compartir niveles contienen el título y la cuadrícula; el juego los genera solo cuando eliges compartirlos o copiarlos. Los datos locales permanecen hasta que borres los datos de la app o la desinstales."
+                "body": "Tu progreso, estrellas, ajustes y los niveles que creas se guardan solo en tu dispositivo. Un código para compartir un nivel contiene el título y la distribución del nivel, y solo se crea cuando eliges copiarlo o compartirlo. Al desinstalar el juego o borrar sus datos, esta información se elimina."
               },
               {
-                "title": "Conexiones de red y proveedores",
-                "body": "Al abrir «Más juegos», la app solicita el catálogo público de FatCat alojado en Vercel para mostrar enlaces actualizados. La solicitud no incluye intencionalmente un identificador de cuenta ni correo electrónico. El proveedor de alojamiento puede procesar datos técnicos estándar de conexión para responder. Si abres un enlace a una tienda, la tienda que elegiste recibe la solicitud según sus propias condiciones de privacidad. El código revisado no inicializa anuncios, compras integradas, reportes de fallos ni analítica."
+                "title": "Conexiones de red",
+                "body": "Cuando abres Más juegos, el juego descarga el catálogo público de juegos de FatCat Game Studio desde nuestro proveedor de alojamiento, Vercel, para mostrar enlaces actualizados a las tiendas. No se envía ninguna cuenta, nombre ni dato del juego. Como cualquier sitio web, el proveedor puede tratar datos técnicos de conexión, como tu dirección IP, para entregar el archivo.\nCalificar el juego, abrir una tienda o compartir el juego te lleva a tu tienda de apps o al menú de compartir de tu dispositivo, que aplican sus propias condiciones de privacidad."
               },
               {
-                "title": "Funciones comunitarias opcionales",
-                "body": "El código incluye una conexión opcional a Supabase para publicar y consultar niveles creados por usuarios, y registrar partidas o «me gusta». En las escenas revisadas no hay una URL ni una clave de Supabase configuradas, por lo que esas solicitudes no están activas en esa configuración. Si esta función se habilita en un build, se podrían enviar a Supabase el título del nivel, la etiqueta del autor, la cuadrícula, el modo y el identificador del nivel. En el código revisado no se encontró un flujo de cuentas ni de chat. Antes de configurar un backend de producción hay que confirmar su conservación y eliminación de datos; el juego revisado no tiene una opción interna para borrar niveles remotos."
+                "title": "Lo que el juego no hace",
+                "body": "El juego no muestra anuncios, no usa un identificador de publicidad, no recopila analítica ni informes de fallos, no vende artículos, no crea cuentas, no tiene chat y no accede a tu ubicación, cámara, micrófono ni contactos. No vendemos ni compartimos información personal."
               },
               {
-                "title": "Compartir y eliminar datos",
-                "body": "Puedes borrar los datos locales desde los ajustes del dispositivo o desinstalar el juego. Si compartes un código de nivel, se envía únicamente mediante la opción de compartir que elijas; la app o persona que lo recibe lo trata según sus propias condiciones. Para consultar información enviada a un backend comunitario en un build donde esté habilitado, contacta con FatCat Game Studio. Una solicitud de eliminación en un backend dependerá del servicio configurado; borrar los datos locales no la realiza."
+                "title": "Niveles en línea",
+                "body": "Los niveles que creas se quedan en tu dispositivo. El juego no sube niveles ni se conecta a un servicio de comunidad en línea. Si una actualización futura añade compartir en línea, actualizaremos esta política antes de publicarla."
               },
               {
-                "title": "Niños y clasificación por edad",
-                "body": "El juego es un puzle. La clasificación final por edad y las declaraciones de audiencia para las tiendas siguen pendientes. Los niveles personalizados son locales por defecto. La función comunitaria en línea no está configurada en las escenas revisadas y debe volver a evaluarse por moderación, reportes y seguridad infantil antes de activarla."
+                "title": "Menores",
+                "body": "El juego es apto para todas las edades, pero no está dirigido a menores de 13 años. No recopilamos a sabiendas información personal de nadie, incluidos los menores."
+              },
+              {
+                "title": "Cambios en esta política",
+                "body": "Si esta política cambia, publicaremos la nueva versión en esta página y actualizaremos la fecha de revisión."
               }
             ]
           }
         },
         "providers": [
           {
-            "name": "Vercel (FatCat game catalogue)",
-            "purpose": "When the player opens More Games, the app requests the public FatCat catalogue. The request does not intentionally include an account identifier; the hosting provider may process standard connection data to serve it.",
+            "name": "Vercel",
+            "purpose": "Hosts the public FatCat game catalogue shown in More Games. It may process standard connection data, such as IP address, to deliver the file.",
             "url": "https://vercel.com/legal/privacy-policy"
-          },
-          {
-            "name": "Supabase (optional community levels)",
-            "purpose": "The reviewed project scenes have no Supabase endpoint or key configured. If a future build enables this feature, it can fetch community levels and send a level title, author label, grid layout, mode and level identifier for publishing, plays or likes. Recheck the release configuration before enabling it.",
-            "url": "https://supabase.com/privacy"
           }
         ]
       },

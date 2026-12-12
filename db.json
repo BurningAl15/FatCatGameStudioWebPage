@@ -755,7 +755,7 @@
       ],
       "privacyProfile": {
         "status": "published",
-        "reviewedAt": "2026-12-11",
+        "reviewedAt": "2026-12-12",
         "locales": {
           "en-US": {
             "intro": "Cover It With Chocolate is a single-player puzzle game by FatCat Game Studio. It has no accounts, ads, analytics or in-app purchases, and we do not collect personal information.",
@@ -767,6 +767,10 @@
               {
                 "title": "Network requests",
                 "body": "When you open More Games, the game downloads FatCat Game Studio’s public game catalogue from our hosting provider, Vercel, to show current store links. No account, name or game data is sent. Like any website, the provider may process standard connection data, such as your IP address, to deliver the file.\nRating the game, opening a store page or sharing the game takes you to your app store or your device’s share sheet, which follow their own privacy terms."
+              },
+              {
+                "title": "Reminders",
+                "body": "If you allow notifications, the game schedules reminders on your device to invite you back, for example to try your next level. They are created and stored on your device and nothing is sent to us. Coming back to the game cancels pending reminders, and you can turn them off in the game’s Settings or in your device settings."
               },
               {
                 "title": "What the game does not do",
@@ -796,6 +800,10 @@
               {
                 "title": "Conexiones de red",
                 "body": "Cuando abres Más juegos, el juego descarga el catálogo público de juegos de FatCat Game Studio desde nuestro proveedor de alojamiento, Vercel, para mostrar enlaces actualizados a las tiendas. No se envía ninguna cuenta, nombre ni dato del juego. Como cualquier sitio web, el proveedor puede tratar datos técnicos de conexión, como tu dirección IP, para entregar el archivo.\nCalificar el juego, abrir una tienda o compartir el juego te lleva a tu tienda de apps o al menú de compartir de tu dispositivo, que aplican sus propias condiciones de privacidad."
+              },
+              {
+                "title": "Recordatorios",
+                "body": "Si permites las notificaciones, el juego programa recordatorios en tu dispositivo para invitarte a volver, por ejemplo a probar tu siguiente nivel. Se crean y se guardan en tu dispositivo, y no se nos envía nada. Al volver al juego se cancelan los recordatorios pendientes, y puedes desactivarlos en los Ajustes del juego o en los ajustes de tu dispositivo."
               },
               {
                 "title": "Lo que el juego no hace",

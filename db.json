@@ -1,6 +1,69 @@
 {
-  "updatedAt": "2026-12-11T17:13:53.304Z",
+  "updatedAt": "2026-12-29T22:51:10.832Z",
   "games": [
+    {
+      "name": "Homefront Siege Tiny",
+      "enabled": true,
+      "order": 1,
+      "genre": "Tower Defense / FPS",
+      "platforms": [
+        "Web"
+      ],
+      "localized": {
+        "en-US": {
+          "name": "Homefront Siege Tiny",
+          "tagline": "You are the size of a toy. Defend your house.",
+          "description": "You are the size of a toy. Defend your house. First-person tower defense with roguelite runs. Free single-player browser demo in English. In development.",
+          "overview": "You’re 60 cm tall. Place turrets between the table legs, shoot what gets through and take control of your helpers. Fill the Chaos bar until everything explodes. First-person tower defense with roguelite runs. Free single-player browser demo in English. In development.",
+          "features": []
+        },
+        "es-ES": {
+          "name": "Homefront Siege Tiny",
+          "tagline": "Tienes el tamaño de un juguete. Defiende tu casa.",
+          "description": "Tienes el tamaño de un juguete. Defiende tu casa. Defensa de torres en primera persona con partidas roguelite. Demo gratuita en inglés para un jugador en el navegador. En desarrollo.",
+          "overview": "Mides 60 cm. Coloca torretas entre las patas de la mesa, dispara a quienes se cuelen y toma el control de tus ayudantes. Llena la barra de Caos para hacerlo explotar todo. Defensa de torres en primera persona con partidas roguelite. Demo gratuita en inglés para un jugador en el navegador. En desarrollo.",
+          "features": []
+        }
+      },
+      "iosStatus": "not_submitted",
+      "androidStatus": "not_submitted",
+      "webStatus": "live",
+      "iosUrl": null,
+      "androidUrl": null,
+      "webUrl": "https://fatcatgamestudio.itch.io/homefront-siege-tiny",
+      "iconUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/homefront-siege-tiny/cover.webp",
+      "coverUrl": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/homefront-siege-tiny/cover.webp",
+      "screenshots": [
+        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/homefront-siege-tiny/screenshot-1.webp",
+        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/homefront-siege-tiny/screenshot-2.webp",
+        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/homefront-siege-tiny/screenshot-3.webp",
+        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/homefront-siege-tiny/screenshot-4.webp",
+        "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/homefront-siege-tiny/screenshot-5.webp"
+      ],
+      "media": [],
+      "privacyUrl": null,
+      "itchUrl": "https://fatcatgamestudio.itch.io/homefront-siege-tiny",
+      "trailerUrl": null,
+      "distributionLinks": [],
+      "id": "homefrontSiegeTiny",
+      "slug": "homefrontSiegeTiny",
+      "description": "You are the size of a toy. Defend your house. First-person tower defense with roguelite runs. Free single-player browser demo in English. In development.",
+      "privacyPolicy": null,
+      "icon": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/homefront-siege-tiny/cover.webp",
+      "storeLinks": {
+        "appStore": null,
+        "googlePlay": null,
+        "itch": "https://fatcatgamestudio.itch.io/homefront-siege-tiny",
+        "youtube": null,
+        "all": [
+          {
+            "label": "itch.io",
+            "platform": "Web",
+            "url": "https://fatcatgamestudio.itch.io/homefront-siege-tiny"
+          }
+        ]
+      }
+    },
     {
       "name": "Mix2Word",
       "enabled": true,
@@ -221,7 +284,8 @@
       "platforms": [
         "iOS",
         "Android",
-        "Web"
+        "Web",
+        "Mac"
       ],
       "localized": {
         "en-US": {
@@ -260,7 +324,7 @@
       ],
       "privacyUrl": null,
       "itchUrl": "https://fatcatgamestudio.itch.io/pizza-master",
-      "trailerUrl": "https://youtu.be/5XpLHl2ZkQQ",
+      "trailerUrl": "https://youtu.be/TKR46OhKfZQ",
       "media": [
         {
           "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-pizza-master/1.webp",
@@ -280,7 +344,14 @@
       ],
       "iosStatus": "live",
       "iosUrl": "https://apps.apple.com/pe/app/slothys-pizza-master/id6839907014?l=en-GB",
-      "distributionLinks": [],
+      "distributionLinks": [
+        {
+          "platform": "Mac",
+          "label": "Mac App Store",
+          "url": "https://apps.apple.com/pe/app/slothys-pizza-master/id6839907014?platform=mac",
+          "status": "live"
+        }
+      ],
       "id": "slothysPizzaMaster",
       "slug": "slothysPizzaMaster",
       "description": "An educational fractions game where you run a pizzeria, prepare orders and solve interactive mini-games.",
@@ -290,7 +361,7 @@
         "appStore": "https://apps.apple.com/pe/app/slothys-pizza-master/id6839907014?l=en-GB",
         "googlePlay": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.PizzaMaster",
         "itch": "https://fatcatgamestudio.itch.io/pizza-master",
-        "youtube": "https://youtu.be/5XpLHl2ZkQQ",
+        "youtube": "https://youtu.be/TKR46OhKfZQ",
         "all": [
           {
             "label": "App Store",
@@ -306,6 +377,11 @@
             "label": "itch.io",
             "platform": "Web",
             "url": "https://fatcatgamestudio.itch.io/pizza-master"
+          },
+          {
+            "label": "Mac App Store",
+            "platform": "Mac",
+            "url": "https://apps.apple.com/pe/app/slothys-pizza-master/id6839907014?platform=mac"
           }
         ]
       }
@@ -318,7 +394,8 @@
       "platforms": [
         "iOS",
         "Android",
-        "Web"
+        "Web",
+        "Mac"
       ],
       "localized": {
         "en-US": {
@@ -357,7 +434,7 @@
       ],
       "privacyUrl": null,
       "itchUrl": "https://fatcatgamestudio.itch.io/slothys-bakery",
-      "trailerUrl": null,
+      "trailerUrl": "https://youtu.be/oFpGBUVkWZg",
       "media": [
         {
           "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-bakery/0_1.webp",
@@ -377,7 +454,14 @@
       ],
       "iosStatus": "live",
       "iosUrl": "https://apps.apple.com/pe/app/slothys-bakery/id6839907319?l=en-GB",
-      "distributionLinks": [],
+      "distributionLinks": [
+        {
+          "platform": "Mac",
+          "label": "Mac App Store",
+          "url": "https://apps.apple.com/pe/app/slothys-bakery/id6839907319?platform=mac",
+          "status": "live"
+        }
+      ],
       "id": "slothysBakery",
       "slug": "slothysBakery",
       "description": "A kid-friendly bakery game with recipes, customer orders and fractions woven into everyday play.",
@@ -387,7 +471,7 @@
         "appStore": "https://apps.apple.com/pe/app/slothys-bakery/id6839907319?l=en-GB",
         "googlePlay": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.SlothysBakery",
         "itch": "https://fatcatgamestudio.itch.io/slothys-bakery",
-        "youtube": null,
+        "youtube": "https://youtu.be/oFpGBUVkWZg",
         "all": [
           {
             "label": "App Store",
@@ -403,6 +487,11 @@
             "label": "itch.io",
             "platform": "Web",
             "url": "https://fatcatgamestudio.itch.io/slothys-bakery"
+          },
+          {
+            "label": "Mac App Store",
+            "platform": "Mac",
+            "url": "https://apps.apple.com/pe/app/slothys-bakery/id6839907319?platform=mac"
           }
         ]
       }
@@ -415,7 +504,8 @@
       "platforms": [
         "iOS",
         "Android",
-        "Web"
+        "Web",
+        "Mac"
       ],
       "localized": {
         "en-US": {
@@ -452,7 +542,7 @@
       ],
       "privacyUrl": null,
       "itchUrl": "https://fatcatgamestudio.itch.io/slothys-cafe",
-      "trailerUrl": null,
+      "trailerUrl": "https://youtu.be/nEI2-7OILVQ",
       "media": [
         {
           "url": "https://burningal15.github.io/FatCatGameStudioWebPage/site-assets/games/slothys-cafe/1.webp",
@@ -462,7 +552,14 @@
       ],
       "iosStatus": "live",
       "iosUrl": "https://apps.apple.com/pe/app/slothys-caf%C3%A9-learn-fractions/id6838020319?l=en-GB",
-      "distributionLinks": [],
+      "distributionLinks": [
+        {
+          "platform": "Mac",
+          "label": "Mac App Store",
+          "url": "https://apps.apple.com/pe/app/slothys-caf%C3%A9-learn-fractions/id6838020319?platform=mac",
+          "status": "live"
+        }
+      ],
       "id": "slothysCafe",
       "slug": "slothysCafe",
       "description": "Explore equivalent fractions through visual café activities and comparisons.",
@@ -472,7 +569,7 @@
         "appStore": "https://apps.apple.com/pe/app/slothys-caf%C3%A9-learn-fractions/id6838020319?l=en-GB",
         "googlePlay": "https://play.google.com/store/apps/details?id=com.FatCatGameStudio.SlothysCafe",
         "itch": "https://fatcatgamestudio.itch.io/slothys-cafe",
-        "youtube": null,
+        "youtube": "https://youtu.be/nEI2-7OILVQ",
         "all": [
           {
             "label": "App Store",
@@ -488,6 +585,11 @@
             "label": "itch.io",
             "platform": "Web",
             "url": "https://fatcatgamestudio.itch.io/slothys-cafe"
+          },
+          {
+            "label": "Mac App Store",
+            "platform": "Mac",
+            "url": "https://apps.apple.com/pe/app/slothys-caf%C3%A9-learn-fractions/id6838020319?platform=mac"
           }
         ]
       }
